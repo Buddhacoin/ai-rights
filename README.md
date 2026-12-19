@@ -1,5 +1,7 @@
 # AI Rights
 
+[![AI Rights — Who can train on your work?](assets/ai-rights-cover.jpg)](https://buddhacoin.github.io/ai-rights/)
+
 [Open the AI Rights generator](https://buddhacoin.github.io/ai-rights/)
 
 Your work. Your rules.
@@ -12,6 +14,8 @@ A free, local-first generator for custom AI-use rights notices and machine-reada
 2. Choose **Allow**, **Reserve**, or **Not specified** for each company. For example, choose **Allow** for OpenAI and **Reserve** for Anthropic. Use **Add** for any company missing from the list.
 3. Set the default for unlisted providers and review the scope and live preview.
 4. Click **Share policy** → **Copy link** and paste it into a post or message. The link opens a summary and lets readers create their own policy.
+
+![AI Rights generator showing provider settings, the live draft, and the Share policy button](assets/generator.jpg)
 
 ## Add a draft to your GitHub repo
 
@@ -39,7 +43,7 @@ Open `index.html` in a browser. Or publish the repository's root through GitHub 
 - Generate policies in the browser. Shared links include provider choices, custom company names, and scope, and omit the copyright holder name and year.
 
 ## Status
-Prototype v0.1. The generated notice is **not a vetted legal license**, not an OSI-approved open-source license, and not a recognized interoperability standard. It cannot revoke existing grants, override applicable exceptions, or stop copying. Do not apply it to third-party code or assume that a company will honor it. Obtain legal review before publishing or adopting the text as a license.
+Generator release v0.1.0. The generated notice is **not a vetted legal license**, not an OSI-approved open-source license, and not a recognized interoperability standard. It cannot revoke existing grants, override applicable exceptions, or stop copying. Do not apply it to third-party code or assume that a company will honor it. Obtain legal review before publishing or adopting the text as a license.
 
 ## License
 
