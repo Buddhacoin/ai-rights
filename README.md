@@ -6,6 +6,28 @@ Your work. Your rules.
 
 A free, local-first generator for custom AI-use rights notices and machine-readable policies. No accounts, backend, dependencies or API keys.
 
+## Create and share your policy
+
+1. Open the generator. Enter the copyright holder and year if you want to download a draft.
+2. Choose **Allow**, **Reserve**, or **Not specified** for each company. For example, choose **Allow** for OpenAI and **Reserve** for Anthropic. Use **Add** for any company missing from the list.
+3. Set the default for unlisted providers and review the scope and live preview.
+4. Click **Share policy** → **Copy link** and paste it into a post or message. The link opens a summary and lets readers create their own policy.
+
+## Add a draft to your GitHub repo
+
+1. In the **NOTICE.txt** tab, click **Download notice**.
+2. Move `AI-RIGHTS-NOTICE-DRAFT.txt` into the root of your repository. Optionally, switch to **ai-policy.json** and download the JSON alongside it.
+3. Link to the draft from your README so readers know where to find it. Keep your existing `LICENSE` file and have the notice reviewed before adopting it.
+4. Commit and push from your repository root.
+
+```sh
+git add AI-RIGHTS-NOTICE-DRAFT.txt README.md
+git commit -m "Add draft AI-use rights notice"
+git push
+```
+
+If you also downloaded the JSON, stage `ai-policy.json` before committing.
+
 ## Run
 Open `index.html` in a browser. Or publish the repository's root through GitHub Pages (Settings → Pages → Deploy from a branch → main / root).
 
