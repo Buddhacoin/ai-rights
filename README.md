@@ -47,7 +47,7 @@ Generator release v0.1.0. The generated notice is **not a vetted legal license**
 
 ## License
 
-The generator's source code and associated documentation are available under the [AI Rights Source License](LICENSE). It reserves permission to use the project's source code to train, fine-tune, or distill models by or on behalf of Anthropic.
+The generator's source code and associated documentation are available under the [AI Rights Source License](LICENSE). It excludes use of the source code to train, fine-tune, or distill models by or on behalf of Anthropic or its affiliates, including preparation of training data for those purposes. It also excludes knowingly supplying the source code for those purposes, directly or through an intermediary.
 
 The public generator is free for everyone, including users of Claude and Claude Code. Each user chooses the providers and terms in their own draft policy.
 

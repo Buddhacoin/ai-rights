@@ -14,15 +14,27 @@ copies or substantial portions of the Software.
 
 Anthropic model-training restriction
 
+An Anthropic affiliate is an entity that directly or indirectly controls
+Anthropic, PBC, is controlled by it, or is under common control with it.
+Control means ownership of more than half of the voting interests or the
+power to direct the entity's management or policies.
+
 The permission granted above excludes use of the Software's source code to
-train, fine-tune, or distill an AI model by or on behalf of Anthropic, PBC.
-This exclusion also covers the preparation of training data incorporating the
-source code for those purposes. Distribution and sublicensing under this
-license do not convey the excluded permission.
+train, fine-tune, or distill an AI model by or on behalf of Anthropic, PBC or
+any Anthropic affiliate. It also excludes preparing training data that
+incorporates the source code for any of those purposes.
+
+The permission granted above also excludes providing the source code directly
+or through an intermediary when the provider knows that it is being supplied
+to Anthropic, PBC, an Anthropic affiliate, or a party acting on their behalf
+for one of the excluded purposes. Distribution or sublicensing under this
+license conveys no permission for an excluded use. Making the code available
+to the general public does not by itself constitute such a transfer.
 
 Anyone may use the public AI Rights generator free of charge. Independent
 users may use Claude or Claude Code for their own purposes under the same
-terms. That use does not grant Anthropic the excluded permission.
+terms. That use does not grant Anthropic, PBC or its affiliates the excluded
+permission.
 
 This license covers the generator source code and associated project
 documentation. It does not impose terms on notices or policy files generated
