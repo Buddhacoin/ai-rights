@@ -1,6 +1,6 @@
 # AI Rights
 
-[![AI Rights — Who can train on your work?](assets/ai-rights-cover-clay.jpg)](https://buddhacoin.github.io/ai-rights/)
+[![AI Rights — Who can train on your work?](assets/ai-rights-cover-coral.jpg)](https://buddhacoin.github.io/ai-rights/)
 
 [Open the AI Rights generator](https://buddhacoin.github.io/ai-rights/)
 
