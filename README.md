@@ -13,7 +13,8 @@ Open `index.html` in a browser. Or publish the repository's root through GitHub 
 - Configure AI-use rights by provider, including custom companies.
 - Choose a default for unlisted organizations.
 - Export a draft rights notice or a JSON policy.
-- Keep all inputs in the browser.
+- Share a link that opens a summary of your choices and lets recipients create their own policy.
+- Generate policies in the browser. Shared links include provider choices, custom company names, and scope, and omit the copyright holder name and year.
 
 ## Status
 Prototype v0.1. The generated notice is **not a vetted legal license**, not an OSI-approved open-source license, and not a recognized interoperability standard. It cannot revoke existing grants, override applicable exceptions, or stop copying. Do not apply it to third-party code or assume that a company will honor it. Obtain legal review before publishing or adopting the text as a license.

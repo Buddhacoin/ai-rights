@@ -4,28 +4,75 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Rights — Your work. Your rules.</title>
 <meta name="description" content="Create a customized AI-use rights notice and machine-readable policy locally in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI Rights — Who can train on your work?">
+<meta property="og:description" content="See which AI providers someone allows to train on their work, then make and share your own policy.">
 <style>
 :root{color-scheme:light;--bg:#f4f6f7;--ink:#17211e;--muted:#69756f;--line:#dce3df;--green:#176c4c;--soft:#e6f4eb;--white:#fff}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,select{font:inherit}button,select{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #73c89b;outline-offset:3px}header{background:#fff;border-bottom:1px solid var(--line)}.nav{max-width:1180px;margin:auto;padding:17px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.04em;font-size:23px}.mark{width:34px;height:34px;background:#132d24;color:#fff;display:grid;place-items:center;border-radius:10px;font-weight:800;letter-spacing:-.08em}.navsmall{color:var(--muted);font-size:13px;font-weight:600}.container{max-width:1180px;margin:auto;padding:45px 24px 24px}.intro{max-width:800px;margin-bottom:32px}.eyebrow{color:var(--green);font-size:13px;letter-spacing:.11em;text-transform:uppercase;font-weight:750;margin:0 0 7px}h1{font-size:clamp(34px,5vw,56px);letter-spacing:-.065em;line-height:1.04;margin:0 0 15px}p{margin:0}.subtitle{font-size:18px;color:var(--muted);max-width:690px}.layout{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;align-items:start}.panel{background:white;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 5px 16px #112c1d05}h2{font-size:20px;letter-spacing:-.035em;margin:0 0 16px}h3{font-size:16px;margin:0 0 7px}.fieldrow{display:grid;grid-template-columns:1fr 100px;gap:12px}label.field{display:flex;flex-direction:column;gap:6px;color:#526159;font-size:14px;font-weight:600}input,select{min-width:0;width:100%;border:1px solid #ccd7cf;border-radius:8px;padding:9px 10px;background:white;color:var(--ink)}.section{border-top:1px solid var(--line);padding-top:20px;margin-top:22px}.field-note{color:var(--muted);font-size:14px;margin-bottom:12px}.provider{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid #edf0ee}.provider:last-child{border-bottom:0}.providerstitle{display:flex;gap:9px;align-items:center;font-weight:620}.initial{height:31px;width:31px;display:grid;place-items:center;background:#edf1ef;border-radius:8px;font-size:14px;font-weight:750}.provider select{width:145px;font-size:14px}.provider select[data-state=reserve]{background:#fff1ed;color:#983b2d;border-color:#ecc8bf}.provider select[data-state=allow]{background:#e8f4eb;color:#16663f;border-color:#b8d9c2}.provider select[data-state=unset]{background:#f8f9f8;color:#606d65}.actions{display:flex;gap:8px;flex-wrap:wrap}.btn{border:1px solid #cdd7cf;background:white;color:#24342a;padding:10px 15px;border-radius:9px;font-weight:650;font-size:14px}.btn:hover{background:#edf4ef}.primary{background:#176c4c;color:white;border-color:#176c4c}.primary:hover{background:#115539}.preview{position:sticky;top:20px}.previewhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}.previewhead h2{margin:0}.pill{font-size:12px;font-weight:700;color:#875110;background:#fff2db;border-radius:999px;padding:5px 9px}.tabs{display:flex;border-bottom:1px solid var(--line);gap:17px;margin-bottom:12px}.tab{border:0;background:none;color:var(--muted);padding:10px 0;font-weight:650;font-size:14px;border-bottom:2px solid transparent}.tab[aria-selected=true]{color:var(--green);border-bottom-color:var(--green)}pre{margin:0 0 17px;border-radius:10px;background:#14241e;color:#e3f1e8;padding:18px;white-space:pre-wrap;overflow:auto;overflow-wrap:anywhere;min-height:320px;max-height:430px;font:13px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace}.notice{font-size:14px;color:#59665f;margin-top:14px;line-height:1.6}.check{display:flex;align-items:center;gap:9px;font-size:14px;margin-top:8px}.check input{width:auto}.custom{display:flex;gap:8px;margin-top:12px}.custom input{flex:1}.status{font-size:14px;color:var(--green);min-height:21px;margin-top:8px}.foot{color:var(--muted);font-size:13px;text-align:center;padding:24px}.summary{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px;margin:14px 0}.summary span{border:1px solid var(--line);border-radius:999px;padding:4px 10px}.summary .reserve{color:#983b2d;background:#fff1ed}.summary .allow{color:#176c4c;background:#e8f4eb}@media(max-width:800px){.layout{grid-template-columns:1fr}.preview{position:static}.container{padding:28px 14px}.nav{padding:15px}.panel{padding:18px}.intro{margin-bottom:24px}}@media(max-width:360px){.fieldrow{grid-template-columns:1fr}.provider select{width:118px}.navsmall{display:none}}
 </style>
+<style>
+[hidden]{display:none!important}
+.btn-link{display:inline-flex;align-items:center;text-decoration:none}
+.shared-policy{max-width:800px;margin-bottom:24px}
+.shared-policy h2{font-size:clamp(24px,4vw,36px);line-height:1.15}
+.shared-policy .actions{margin-top:20px}
+.shared-list{margin:0 0 16px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}
+.shared-list div{border:1px solid var(--line);border-radius:10px;padding:12px}
+.shared-list dt{font-weight:750}
+.shared-list dd{margin:4px 0 0;overflow-wrap:anywhere}
+.share-dialog{width:min(480px,calc(100% - 28px));color:var(--ink)}
+.share-dialog::backdrop{background:#14241e99}
+.share-dialog .actions{margin-top:14px}
+.share-dialog .field-note{margin-top:12px}
+.providerstitle{min-width:0;overflow-wrap:anywhere}
+.provider select,.initial{flex-shrink:0}
+</style>
 </head>
 <body>
-<header><div class="nav"><div class="brand"><span class="mark" aria-hidden="true">AR</span>AI Rights</div><div class="navsmall">Local-first · No account</div></div></header>
+<header><div class="nav"><div class="brand"><span class="mark" aria-hidden="true">AR</span>AI Rights</div><a class="btn btn-link" href="https://github.com/Buddhacoin/ai-rights" target="_blank" rel="noopener">☆ Star on GitHub</a></div></header>
 <main class="container">
-<div class="intro"><p class="eyebrow">AI rights notice generator</p><h1>Your work. Your rules.</h1><p class="subtitle">Choose which AI providers may use your copyrighted work. Generate a human-readable draft and a machine-readable policy.</p></div>
-<div class="layout">
+<div class="intro" id="intro"><p class="eyebrow">AI rights notice generator</p><h1>Your work. Your rules.</h1><p class="subtitle">Choose which AI providers may use your copyrighted work. Generate a human-readable draft and a machine-readable policy.</p></div>
+<section class="panel shared-policy" id="sharedPolicy" aria-labelledby="sharedTitle" hidden>
+  <h2 id="sharedTitle">Who I allow to train AI on my work</h2>
+  <dl class="shared-list">
+    <div><dt>Allowed</dt><dd id="sharedAllowed"></dd></div>
+    <div><dt>Rights reserved</dt><dd id="sharedReserved"></dd></div>
+    <div><dt>Not specified</dt><dd id="sharedUnspecified"></dd></div>
+  </dl>
+  <p id="sharedDefault"></p>
+  <p class="notice">Shared draft · View the full notice and scope under “Edit a copy.”</p>
+  <div class="actions">
+    <a class="btn btn-link primary" href="./">Create your own policy</a>
+    <button class="btn" id="editShared">Edit a copy</button>
+    <button class="btn" id="reshare">Share policy</button>
+  </div>
+</section>
+<div class="layout" id="editor">
 <section class="panel" aria-labelledby="config"><h2 id="config">Configure your policy</h2>
 <div class="fieldrow"><label class="field">Copyright holder<input id="owner" placeholder="Your name or organization" maxlength="160"></label><label class="field">Year<input id="year" type="number" min="1900" max="2200" value="2026"></label></div>
 <div class="section"><h3>AI providers</h3><p class="field-note">Choose whether to grant or reserve AI training rights for each provider.</p><div class="actions"><button class="btn" id="reserveAll">Reserve all</button><button class="btn" id="clearAll">Reset</button></div><div id="providers"></div><div class="custom"><input id="custom" placeholder="Add another company" aria-label="Custom company" maxlength="80"><button class="btn" id="add">Add</button></div></div>
 <div class="section"><h3>Unlisted providers</h3><label class="field">Default policy<select id="default"><option value="reserve">Reserve AI rights</option><option value="unset">No additional grant</option></select></label></div>
 <div class="section"><h3>Scope</h3><p class="field-note">Training, fine-tuning, distillation and dataset creation are included.</p><label class="check"><input type="checkbox" id="eval"> Include model evaluation and benchmarking</label><label class="check"><input type="checkbox" id="crawl"> Include collection for the selected AI uses</label></div>
 </section>
-<section class="panel preview" aria-labelledby="preview-title"><div class="previewhead"><h2 id="preview-title">Live preview</h2><span class="pill">Draft · v0.1</span></div><div class="tabs" role="tablist" aria-label="Output type"><button class="tab" id="noticeTab" role="tab" aria-selected="true">NOTICE.txt</button><button class="tab" id="jsonTab" role="tab" aria-selected="false">ai-policy.json</button></div><div class="summary" id="summary"></div><pre id="output" tabindex="0" role="tabpanel"></pre><div class="actions"><button class="btn primary" id="download">Download notice</button><button class="btn" id="copy">Copy text</button></div><div class="status" id="status" aria-live="polite"></div><p class="notice"><strong>Before publishing:</strong> This is a draft rights notice, not an approved open-source license. It does not revoke rights already granted or prevent technical access. Only apply it to work you control; seek legal review before relying on it.</p></section>
-</div></main><footer class="foot">AI Rights · All choices stay on this device.</footer>
+<section class="panel preview" aria-labelledby="preview-title"><div class="previewhead"><h2 id="preview-title">Live preview</h2><span class="pill">Draft · v0.1</span></div><div class="tabs" role="tablist" aria-label="Output type"><button class="tab" id="noticeTab" role="tab" aria-selected="true">NOTICE.txt</button><button class="tab" id="jsonTab" role="tab" aria-selected="false">ai-policy.json</button></div><div class="summary" id="summary"></div><pre id="output" tabindex="0" role="tabpanel"></pre><div class="actions"><button class="btn" id="download">Download notice</button><button class="btn" id="copy">Copy text</button><button class="btn primary" id="share">Share policy</button></div><div class="status" id="status" aria-live="polite"></div><p class="notice"><strong>Before publishing:</strong> This is a draft rights notice, not an approved open-source license. It does not revoke rights already granted or prevent technical access. Only apply it to work you control; seek legal review before relying on it.</p></section>
+</div></main><footer class="foot">AI Rights · Policies are generated in your browser.</footer>
+<dialog class="panel share-dialog" id="shareDialog" aria-labelledby="shareTitle">
+  <h2 id="shareTitle">Share your AI policy</h2>
+  <label class="field">Share link<input id="shareLink" type="url" readonly></label>
+  <p class="field-note">Anyone with the link can see your choices, including custom company names. Your copyright holder name stays out of the link.</p>
+  <div class="actions">
+    <button class="btn primary" id="copyLink">Copy link</button>
+    <button class="btn" id="nativeShare" hidden>Share…</button>
+    <form method="dialog"><button class="btn">Close</button></form>
+  </div>
+  <div class="status" id="shareStatus" aria-live="polite"></div>
+</dialog>
 <script>
 'use strict';
 const byId=id=>document.getElementById(id);
-const providers=['OpenAI','Anthropic','Google','Meta','DeepSeek','xAI','Microsoft','Mistral AI','Amazon','Alibaba'].map(name=>({name,state:'unset'}));
+const defaultProviderNames = ['OpenAI', 'Anthropic', 'Google', 'Meta', 'DeepSeek', 'xAI', 'Microsoft', 'Mistral AI', 'Amazon', 'Alibaba'];
+const providers = [];
 let tab='notice';
 const stateLabels={allow:'Allow',reserve:'Reserve',unset:'Not specified'};
 function policy(){return {version:'0.1-draft',copyrightHolder:byId('owner').value.trim(),year:byId('year').value,scope:['model training','fine-tuning','distillation','dataset creation',...(byId('eval').checked?['model evaluation','benchmarking']:[]),...(byId('crawl').checked?['collection for selected AI uses']:[])],default:byId('default').value,providers:providers.map(p=>({...p}))};}
@@ -37,5 +84,122 @@ byId('add').onclick=add;byId('custom').addEventListener('keydown',e=>{if(e.key==
 byId('reserveAll').onclick=()=>{providers.forEach(p=>p.state='reserve');renderProviders();render()};byId('clearAll').onclick=()=>{providers.forEach(p=>p.state='unset');renderProviders();render()};
 ['owner','year','default','eval','crawl'].forEach(id=>byId(id).addEventListener('input',render));byId('noticeTab').onclick=()=>{tab='notice';render()};byId('jsonTab').onclick=()=>{tab='json';render()};
 byId('download').onclick=()=>{if(!byId('owner').value.trim()||!byId('year').checkValidity()||!byId('year').value){byId('status').textContent='Enter a valid copyright holder and year first.';return;}const content=byId('output').textContent;const blob=new Blob([content+'\n'],{type:tab==='notice'?'text/plain;charset=utf-8':'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=tab==='notice'?'AI-RIGHTS-NOTICE-DRAFT.txt':'ai-policy.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);byId('status').textContent='Draft export ready.'};
-byId('copy').onclick=async()=>{try{await navigator.clipboard.writeText(byId('output').textContent);byId('status').textContent='Copied.'}catch{const r=document.createRange();r.selectNodeContents(byId('output'));const s=window.getSelection();s.removeAllRanges();s.addRange(r);byId('status').textContent='Text selected — use your device’s Copy command.'}};renderProviders();render();
+byId('copy').onclick=async()=>{try{await navigator.clipboard.writeText(byId('output').textContent);byId('status').textContent='Copied.'}catch{const r=document.createRange();r.selectNodeContents(byId('output'));const s=window.getSelection();s.removeAllRanges();s.addRange(r);byId('status').textContent='Text selected — use your device’s Copy command.'}};
+
+const sharePrefix = '#policy=';
+const maxShareLength = 8000;
+
+function readSharedPolicy(hash) {
+  if (!hash.startsWith(sharePrefix) || hash.length > maxShareLength) return null;
+
+  let shared;
+  try {
+    shared = JSON.parse(decodeURIComponent(hash.slice(sharePrefix.length)));
+  } catch {
+    return null;
+  }
+
+  if (!shared || shared.version !== 1 || !['reserve', 'unset'].includes(shared.default)
+      || typeof shared.evaluation !== 'boolean' || typeof shared.collection !== 'boolean'
+      || !Array.isArray(shared.providers) || !shared.providers.length) return null;
+
+  const names = new Set();
+  for (const provider of shared.providers) {
+    if (!provider || typeof provider.name !== 'string' || !provider.name.trim()
+        || provider.name.length > 80 || provider.name !== provider.name.trim()
+        || typeof provider.state !== 'string' || !Object.hasOwn(stateLabels, provider.state)) return null;
+    const key = provider.name.toLowerCase();
+    if (names.has(key)) return null;
+    names.add(key);
+  }
+  return shared;
+}
+
+function showShareDialog() {
+  const url = new URL(location.href);
+  url.search = '';
+  url.hash = sharePrefix + encodeURIComponent(JSON.stringify({
+    version: 1,
+    default: byId('default').value,
+    evaluation: byId('eval').checked,
+    collection: byId('crawl').checked,
+    providers
+  }));
+  if (url.hash.length > maxShareLength) {
+    byId('status').textContent = 'This policy is too large to share as a link. Download it instead.';
+    return;
+  }
+  byId('shareLink').value = url.href;
+  byId('shareStatus').textContent = '';
+  byId('shareDialog').showModal();
+}
+
+function loadPolicyFromLink() {
+  const shared = readSharedPolicy(location.hash);
+  byId('sharedPolicy').hidden = !shared;
+  byId('intro').hidden = Boolean(shared);
+  byId('editor').hidden = Boolean(shared);
+  if (shared) {
+    providers.splice(0, providers.length, ...shared.providers);
+    byId('default').value = shared.default;
+    byId('eval').checked = shared.evaluation;
+    byId('crawl').checked = shared.collection;
+    for (const [state, id] of Object.entries({
+      allow: 'sharedAllowed', reserve: 'sharedReserved', unset: 'sharedUnspecified'
+    })) {
+      byId(id).textContent = providers.filter(provider => provider.state === state)
+        .map(provider => provider.name).join(', ') || 'None';
+    }
+    byId('sharedDefault').textContent = shared.default === 'reserve'
+      ? 'Unlisted providers · AI-use rights reserved'
+      : 'Unlisted providers · No additional grant';
+  } else {
+    providers.splice(0, providers.length, ...defaultProviderNames.map(name => ({name, state: 'unset'})));
+    byId('default').value = 'reserve';
+    byId('eval').checked = false;
+    byId('crawl').checked = false;
+  }
+  renderProviders();
+  render();
+  if (!shared && location.hash.startsWith(sharePrefix)) {
+    byId('status').textContent = 'This policy link is invalid or unsupported.';
+  }
+}
+
+byId('share').onclick = showShareDialog;
+byId('reshare').onclick = showShareDialog;
+byId('editShared').onclick = () => {
+  history.replaceState(null, '', location.pathname + location.search);
+  byId('sharedPolicy').hidden = true;
+  byId('intro').hidden = false;
+  byId('editor').hidden = false;
+  byId('config').setAttribute('tabindex', '-1');
+  byId('config').focus();
+};
+byId('copyLink').onclick = async () => {
+  const link = byId('shareLink');
+  try {
+    await navigator.clipboard.writeText(link.value);
+    byId('shareStatus').textContent = 'Link copied.';
+  } catch {
+    link.select();
+    byId('shareStatus').textContent = 'Link selected. Use your device’s Copy command.';
+  }
+};
+byId('nativeShare').hidden = typeof navigator.share !== 'function';
+byId('nativeShare').onclick = async () => {
+  try {
+    await navigator.share({
+      title: 'My AI training policy',
+      text: 'Here’s who I allow to train AI on my work. Who would you allow?',
+      url: byId('shareLink').value
+    });
+  } catch (error) {
+    if (error.name !== 'AbortError') {
+      byId('shareStatus').textContent = 'Use Copy link to share your policy.';
+    }
+  }
+};
+window.addEventListener('hashchange', loadPolicyFromLink);
+loadPolicyFromLink();
 </script></body></html>
