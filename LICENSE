@@ -1,4 +1,4 @@
-MIT License
+AI Rights Source License
 
 Copyright (c) 2026 Buddhacoin
 
@@ -11,6 +11,23 @@ furnished to do so, subject to the following conditions:
 
 The above copyright notice and this permission notice shall be included in all
 copies or substantial portions of the Software.
+
+Anthropic model-training restriction
+
+The permission granted above excludes use of the Software's source code to
+train, fine-tune, or distill an AI model by or on behalf of Anthropic, PBC.
+This exclusion also covers the preparation of training data incorporating the
+source code for those purposes. Distribution and sublicensing under this
+license do not convey the excluded permission.
+
+Anyone may use the public AI Rights generator free of charge. Independent
+users may use Claude or Claude Code for their own purposes under the same
+terms. That use does not grant Anthropic the excluded permission.
+
+This license covers the generator source code and associated project
+documentation. It does not impose terms on notices or policy files generated
+by users and does not change permissions previously granted under a different
+license.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,

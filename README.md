@@ -47,7 +47,11 @@ Generator release v0.1.0. The generated notice is **not a vetted legal license**
 
 ## License
 
-The generator's source code and associated documentation are available under the [MIT License](LICENSE).
+The generator's source code and associated documentation are available under the [AI Rights Source License](LICENSE). It reserves permission to use the project's source code to train, fine-tune, or distill models by or on behalf of Anthropic.
+
+The public generator is free for everyone, including users of Claude and Claude Code. Each user chooses the providers and terms in their own draft policy.
+
+[Release v0.1.0](https://github.com/Buddhacoin/ai-rights/releases/tag/v0.1.0) and other copies previously distributed under MIT retain their existing permissions. The current license is a custom source-available license.
 
 ## Contributing
 Feedback on accessibility, export formats, and policy semantics is welcome.
